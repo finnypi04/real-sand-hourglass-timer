@@ -1,0 +1,6 @@
+{
+  "name": "Hourglass Timer",
+  "description": "A minimalist single-page hourglass timer featuring lifelike sand flow animation and modern controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
